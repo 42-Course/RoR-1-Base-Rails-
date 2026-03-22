@@ -1,0 +1,18 @@
+<% content_for :title, "Log Book" %>
+
+<div class="container">
+  <main class="cs-main">
+    <h1 class="cs-title">Log Book</h1>
+
+    <%= form_with url: write_log_path, method: :post, local: true, class: "mb-4" do %>
+      <div class="input-group">
+        <%= text_field_tag :entry, nil, class: "form-control", placeholder: "Write a log entry..." %>
+        <%= submit_tag "Write", class: "btn btn-danger" %>
+      </div>
+    <% end %>
+
+    <% @entries.each do |entry| %>
+      <p class="cs-paragraph"><%= entry %></p>
+    <% end %>
+  </main>
+</div>

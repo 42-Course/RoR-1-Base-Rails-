@@ -1,0 +1,694 @@
+{
+  "url": "https://www.pragtob.info/rails-beginner-cheatsheet/",
+  "sections": [
+    {
+      "title": "Cheat Sheet Conventions",
+      "elements": [
+        {
+          "type": "paragraph",
+          "content": "<strong>Bold</strong> words are what is really important e.g.\n  the command and concept shown in the usage category. In the code usage and\n  example columns these highlight the main part of the concept, like this:\n  <code>general_stuff<strong>.concept</strong></code>.\n  In the same columns <code><em>italic_words</em></code> mark the\n  arguments/parameters of a command/method."
+        },
+        {
+          "type": "paragraph",
+          "content": "However <em>italic words</em> in the descriptions or general text denote\n  more general concepts or concepts explained elsewhere in this cheat\n  sheet or in general."
+        }
+      ]
+    },
+    {
+      "title": "Console Basics",
+      "elements": [
+        {
+          "type": "paragraph",
+          "content": "The console (also called <em>command line, command prompt or\n  terminal</em>) is just another way of interacting with your computer.\n  So you can basically do anything with it that you could also do with\n  your graphical desktop user interface. This sections contains a couple\n  of examples."
+        },
+        {
+          "type": "paragraph",
+          "content": "For the different operating systems <strong>starting the console</strong>\n  differs."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Windows:</strong> Open the start menu and search for\n    command prompt. Alternatively choose <em>execute</em> and enter\n    <em>cmd</em>.",
+            "<strong>Mac:</strong> Open Spotlight, type <em>terminal</em>, and\n    start that program.",
+            "<strong>Linux:</strong> The terminal should be one of the main\n    options once you open the main menu of your distribution. Otherwise\n    search for <em>terminal</em> if your distribution has such an option\n    or look under Accessories."
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Usage",
+            "Examples",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Change directory",
+              "<code><strong>cd</strong> <em>directory</em></code>",
+              "<p><code>cd my_app</code></p>\n\n      <p><code>cd my_app/app/controllers</code></p>",
+              "Changes the directory to the specified directory on the\n      console."
+            ],
+            [
+              "List contents directory",
+              "<p><code><strong>ls</strong> <em>directory</em></code></p>\n\n      <p><code>Windows: <strong>dir</strong> <em>directory</em></code>\n      </p>",
+              "<p><code><strong>ls</strong></code></p>\n\n      <p><code><strong>ls</strong> <em>my_app</em></code></p>",
+              "Shows all contents (files and folders) of the directory.\n      If no directory is specified shows the contents of the\n      current directory."
+            ],
+            [
+              "Directory you are currently in",
+              "<code><strong>pwd</strong></code>",
+              "<code><strong>pwd</strong></code>",
+              "Shows the full path of the directory you are currently\n      in. E.g. /home/tobi/railsgirls\n      <br>\n      A note on filenames: if a file or directory name starts with a slash / as in the output of pwd above, it is an absolute filename specifying the complete filename starting at the root of the current file system (e.g. hard disk). If the slash (/) is omitted, the file name is relative to the current working directory."
+            ],
+            [
+              "Create a new directory",
+              "<code><strong>mkdir</strong> <em>name</em></code>",
+              "<p><code><strong>mkdir</strong> <em>rails</em></code></p>\n      <p><code><strong>mkdir</strong> <em>fun</em></code></p>",
+              "Creates a directory with the given name in the folder you are currently\n      in."
+            ],
+            [
+              "Delete a file",
+              "<p><code><strong>rm</strong> <em>file</em></code></p>\n\n      <p><code>Windows: <strong>del</strong> <em>file</em></code>\n    </p>",
+              "<p><code><strong>rm</strong> <em>foo</em></code></p>\n      <p><code><strong>rm</strong> <em>index.html</em></code></p>\n      <p><code><strong>rm</strong> <em>pictures/old_picture.jpg</em></code></p>",
+              "<p>Deletes the specified file. Be <strong>extra cautious</strong> with this\n      as it would be too bad to delete something you still need :-(</p>\n      <p>\n        You can simply specify the name of a file of the directory you are\n        currently in. However you can also specify a path, this is shown in the\n        third example. There we delete the <em>old_picture.jpg</em> file from\n        the <em>pictures</em> folder.\n      </p>"
+            ],
+            [
+              "Delete a directory",
+              "<p><code><strong>rm -r</strong> <em>folder</em></code></p>\n\n      <p><code>Windows: <strong>rd</strong> <em>folder</em></code>\n    </p>",
+              "<p><code><strong>rm -r</strong> <em>stuff_i_dont_need</em></code></p>\n      <p><code><strong>rm -r</strong> <em>stuff_i_dont_need/</em></code></p>\n      <p><code><strong>rm -r</strong> <em>old_application</em></code></p>",
+              "<p>Deletes the specified folder <strong>and all of its contents</strong>.\n        So please be <strong>super cautious</strong> with this! Make sure that\n        you do not need any of the contents of this folder any more.\n      </p>\n      <p>\n        So why would you want to delete a whole folder? Well maybe it was an old\n        application that you do not need anymore :-)\n      </p>"
+            ],
+            [
+              "Starting a program",
+              "<code><strong>program</strong> <em>arguments</em></code>",
+              "<p><code><strong>firefox</strong></code></p>\n\n      <p><code>\n        <strong>firefox</strong> <em>railsgirlsberlin.de</em></code>\n      </p>\n\n      <p><code><strong>irb</strong></code></p>",
+              "Starts the program with the given name and arbitrary arguments\n      if the program takes arguments. Firefox is just one example. Starting\n      Firefox without arguments just opens up Firefox. If you give it an\n      argument it opens the specified URL.\n      When you type in <code>irb</code> this starts <em>interactive ruby</em>."
+            ],
+            [
+              "Abort the program",
+              "Press <strong>Ctrl + C</strong>",
+              "-",
+              "This will abort the program currently running in the terminal.\n      For instance this is used to shut down the Rails server.\n      You can also abort many other related tasks with it, including:\n      bundle install, rake db:migrate, git pull and many more!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ruby Basics",
+      "elements": [
+        {
+          "type": "paragraph",
+          "content": "Ruby is the programming language Ruby on Rails is written in. So most\n  of the time you will be writing Ruby code. Therefore it is good to\n  grasp the basics of Ruby. If you just want to play with Ruby, type\n  <strong>irb</strong> into your console to start interactive ruby. There\n  you can easily experiment with Ruby. To leave irb, type\n  <strong>exit</strong>."
+        },
+        {
+          "type": "paragraph",
+          "content": "This is just a very small selection of concepts. This is especially\n  true later on when we talk about what Arrays, Strings etc. can do.\n  For more complete information have a look at\n  <a href=\"http://ruby-doc.org/\">ruby-doc</a> or search with your favorite\n  search engine!"
+        },
+        {
+          "type": "subtitle",
+          "content": "General concepts"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Usage",
+            "Examples",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Comment",
+              "<code><strong>#</strong> <em>Comment text</em></code>",
+              "<p>\n      <code><strong>#</strong> <em>This text is a comment</em></code>\n    </p>\n\n    <p>\n      <code>some.ruby_code <strong>#</strong> A comment</code>\n    </p>\n\n    <p>\n      <code><strong>#</strong> some.ignored_ruby_code</code>\n    </p>",
+              "Ruby ignores everything that is marked as a comment. It does not try\n    to execute it. Comments are just there for you as information.\n    Comments are also commonly used to <em>comment out code</em>. That\n    is when you don't want some part of your code to execute\n    but you don't want to delete it just yet, because you are trying\n    different things out."
+            ],
+            [
+              "Variables",
+              "<code><strong>variable =</strong> <em>some_value</em></code>",
+              "<pre><code><strong>name =</strong> <em>\"Tobi\"</em>\n<strong>name</strong> # =&gt; \"Tobi\"</code></pre>\n<pre><code><strong>sum =</strong> <em>18 + 5</em>\n<strong>sum</strong> # =&gt; 23</code></pre>",
+              "With a variable you tell Ruby that from now on you want to refer to\n    that value by the name you gave it. So for the first example, from\n    now on when you use <em>name</em> Ruby will know that you meant\n    <em>\"Tobi\"</em>."
+            ],
+            [
+              "Console output",
+              "<code><strong>puts</strong> <em>something</em></code>",
+              "<p><code><strong>puts</strong> <em>\"Hello World\"</em></code></p>\n\n    <p><code><strong>puts</strong> <em>[1, 5, \"mooo\"]</em></code></p>",
+              "Prints its argument to the console. Can be used in Rails apps\n    to print something in the console where the server is running."
+            ],
+            [
+              "Call a method",
+              "<code>object<strong>.method</strong><em>(arguments)</em></code>",
+              "<p><code>string<strong>.length</strong></code></p>\n\n    <p><code>\n      array<strong>.delete_at</strong><em>(2)</em>\n    </code></p>\n\n    <p><code>string<strong>.gsub</strong><em>(\"ae\", \"ä\")</em></code></p>",
+              "<p>Calling a method is also often referred to as\n      <em>sending a message</em> in Ruby. Basically we are sending an\n      object some kind of message and are waiting for its response.\n      This message may have no arguments or multiple arguments, depending\n      on the message.\n      So we kindly ask the object to do something or give us some\n      information.\n      When you \"call a method\" or \"send a message\" something happens. In the\n      first example we ask a String how long it is (how many\n      characters it consists of). In the last example we substitute all\n      occurrences of \"ae\" in the string with the German \"ä\".</p>\n\n    <p>\n      Different kinds of objects (Strings, Numbers, Arrays...)\n      understand different messages.\n    </p>"
+            ],
+            [
+              "Define a method",
+              "<pre><code><strong>def</strong> <em>name(parameter)</em>\n  <em># method body</em>\n<strong>end</strong></code></pre>",
+              "<pre><code><strong>def</strong> <em>greet(name)</em>\n  <em>puts \"Hi there \" + name</em>\n<strong>end</strong></code></pre>",
+              "<p>Methods are basically reusable units of behaviour. And you can\n      define them yourself just like this. Methods are small and focused\n      on implementing a specific behaviour.</p>\n\n    <p>\n      Our example method is focused on greeting people.\n      You could call it like this: <code>greet(\"Tobi\")</code>\n    </p>"
+            ],
+            [
+              "Equality",
+              "<code>object <strong>==</strong> other</code>",
+              "<p><code>true <strong>==</strong> true # =&gt; true</code></p>\n\n    <p><code>3 <strong>==</strong> 4 # =&gt; false</code></p>\n\n    <p><code>\"Hello\" <strong>==</strong> \"Hello\" # =&gt; true</code></p>\n\n    <p><code>\"Helo\" <strong>==</strong> \"Hello\" # =&gt; false</code></p>",
+              "With two equal signs you can check if two things are the\n    same. If so, <code>true</code> will be returned; otherwise, the result\n    will be <code>false</code>."
+            ],
+            [
+              "Inequality",
+              "<code>object <strong>!=</strong> other</code>",
+              "<p><code>true <strong>!=</strong> true # =&gt; false</code></p>\n\n    <p><code>3 <strong>!=</strong> 4 # =&gt; true</code></p>",
+              "Inequality is the inverse to equality, e.g. it results in\n    <code>true</code> when two values are not the same and it results\n    in <code>false</code> when they are the same."
+            ],
+            [
+              "Decisions with if",
+              "<pre><code><strong>if</strong> <em>condition</em>\n  # happens when true\n<strong>else</strong>\n  # happens when false\n<strong>end</strong>\n</code></pre>",
+              "<pre><code><strong>if</strong> <em>input == password</em>\n  grant_access\n<strong>else</strong>\n  deny_access\n<strong>end</strong>\n</code></pre>",
+              "<p>With if-clauses you can decide based upon a <em>condition</em>\n      what to do. When the condition is considered true, then the code\n      after it is executed. If it is considered false, the code after\n      the \"else\" is executed.</p>\n\n    <p>\n      In the example, access is granted based upon the decision if a\n      given input matches the password.\n    </p>"
+            ],
+            [
+              "Constants",
+              "<code><strong>CONSTANT =</strong> <em>some_value</em></code>",
+              "<pre><code><strong>PI = 3.1415926535</strong>\n<strong>PI</strong> # =&gt; 3.1415926535</code></pre>\n<pre><code><strong>ADULT_AGE</strong> = 18\n<strong>ADULT_AGE</strong> # =&gt; 18</code></pre>",
+              "Constants look like variables, just in UPCASE. Both hold\n    values and give you a name to refer to those values. However while\n    the value a variable holds may change or might be of an unknown\n    value (if you save user input in a variable) constants are\n    different. They have a known value that should never change. Think\n    of it a bit like mathematical or physical constants. These don't\n    change, they always refer to the same value."
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "content": "Numbers"
+        },
+        {
+          "type": "paragraph",
+          "content": "Numbers are what you would expect them to be, normal\n  numbers that you use to perform basic math operations."
+        },
+        {
+          "type": "paragraph",
+          "content": "More information about numbers can be found in the\n  <a href=\"http://ruby-doc.org/core-2.0/Numeric.html\">ruby-doc of Numeric</a>."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Usage",
+            "Examples",
+            "Description"
+          ],
+          "rows": [
+            [
+              "normal Number",
+              "<code><strong>number_of_your_choice</strong></code>",
+              "<p><code><strong>0</strong></code></p>\n\n      <p><code><strong>-11</strong></code></p>\n\n      <p><code><strong>42</strong></code></p>",
+              "Numbers are natural for Ruby, you just have to enter them!"
+            ],
+            [
+              "Decimals",
+              "<code><strong>main.decimal</strong></code>",
+              "<p><code><strong>3.2</strong></code></p>\n\n      <p><code><strong>-5.0</strong></code></p>",
+              "You can achieve decimal numbers in Ruby simply by adding a point."
+            ],
+            [
+              "Basic Math",
+              "<code>n <strong>operator</strong> <em>m</em></code>",
+              "<p><code>2 <strong>+</strong> <em>3</em> # =&gt; 5</code></p>\n\n      <p><code>5 <strong>-</strong> <em>7</em> # =&gt; -2</code></p>\n\n      <p><code>8 <strong>*</strong> <em>7</em> # =&gt; 56</code></p>\n\n      <p><code>84 <strong>/</strong> <em>4</em> # =&gt; 21</code></p>",
+              "In Ruby you can easily use basic math operations.\n      In that sense you may use Ruby as a super-powered calculator."
+            ],
+            [
+              "Comparison",
+              "<code>n <strong>operator</strong> <em>m</em></code>",
+              "<p><code>12 <strong>&gt;</strong> <em>3</em> # =&gt; true</code></p>\n\n      <p><code>12 <strong>&lt;</strong> <em>3</em> # =&gt; false</code></p>\n\n      <p><code>7 <strong>&gt;=</strong> <em>7</em> # =&gt; true</code></p>",
+              "<p>Numbers may be compared to determine if a number is bigger or smaller\n        than another number. When you have the age of a person saved in the\n        <code>age</code> variable you can see if that person is considered\n        an adult in Germany:</p>\n\n      <p><code>age &gt;= 18 # true or false</code></p>"
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "content": "Strings"
+        },
+        {
+          "type": "paragraph",
+          "content": "Strings are used to hold textual information. They may contain\n  single characters, words, sentences or a whole book. However you may\n  just think of them as an ordered collection of characters."
+        },
+        {
+          "type": "paragraph",
+          "content": "You can find out more about Strings at the\n  <a href=\"http://ruby-doc.org/core-2.0/String.html\">ruby-doc page about\n    Strings</a>."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Usage",
+            "Examples",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Create",
+              "<p><code><strong>'</strong>A string<strong>'</strong></code></p>",
+              "<p><code><strong>'</strong>Hello World<strong>'</strong></code></p>\n\n      <p><code><strong>'</strong>a<strong>'</strong></code></p>\n\n      <p><code>\n        <strong>'</strong>Just characters 129 _!$%^<strong>'</strong>\n      </code></p>\n\n      <p><code><strong>''</strong></code></p>",
+              "A string is created by putting quotation marks around a\n      character sequence. A <a href=\"https://github.com/bbatsov/ruby-style-guide/\">Ruby style guide</a>\n      recommends using single quotes for simple strings."
+            ],
+            [
+              "Interpolation",
+              "<p><code><strong>\"</strong>A string and an #{expression}<strong>\"</strong></code></p>",
+              "<p><code><strong>\"</strong>Email: #{user.email}<strong>\"</strong></code></p>\n\n      <p><code><strong>\"</strong>The total is #{2 + 2}<strong>\"</strong></code></p>\n\n      <p><code><strong>\"</strong>A simple string<strong>\"</strong></code></p>",
+              "You can combine a string with a variable or Ruby expression using double quotation marks.\n      This is called \"interpolation.\" It is okay to use double quotation marks around a simple\n      string, too."
+            ],
+            [
+              "Length",
+              "<code>string<strong>.length</strong></code>",
+              "<p><code>\"Hello\"<strong>.length</strong> # =&gt; 5</code></p>\n\n      <p><code>\"\"<strong>.length</strong> # =&gt; 0</code></p>",
+              "You can send a string a message, asking it how long it is and it\n      will respond with the number of characters it consists of. You could\n      use this to check if the desired password of a user exceeds the\n      required minimum length. Notice how we add a comment to show the\n      expected result."
+            ],
+            [
+              "Concatenate",
+              "<code>string <strong>+</strong> <em>string2</em></code>",
+              "<pre><code>\"Hello \" <strong>+</strong> <em>\"reader\"</em>\n# =&gt; \"Hello reader\"</code></pre>\n      <p><code>\"a\" <strong>+</strong> <em>\"b\"</em> <strong>+</strong>\n        <em>\"c\"</em>\n        # =&gt; \"abc\"</code></p>",
+              "Concatenates two or more strings together and returns the result."
+            ],
+            [
+              "Substitute",
+              "<pre><code>string<strong>.gsub</strong><em>(a_string,\nsubstitute)</em></code></pre>",
+              "<pre><code>\"Hae\"<strong>.gsub</strong><em>(\"ae\", \"ä\")\n# =&gt; \"Hä\"</em></code></pre>\n<pre><code>\"Hae\"<strong>.gsub</strong><em>(\"b\", \"ä\")\n# =&gt; \"Hae\"</em></code></pre>\n<pre><code>\"Greenie\"<strong>.gsub</strong><em>(\"e\", \"u\")\n# =&gt; \"Gruuniu\"</em></code></pre>",
+              "<em>gsub</em> stands for \"globally substitute\". It substitutes all\n      occurrences of <code>a_string</code> within the string with\n      <code>substitute</code>."
+            ],
+            [
+              "Access",
+              "<code>\n        string<strong>[</strong><em>position</em><strong>]</strong>\n      </code>",
+              "<code>\n        \"Hello\"<strong>[</strong><em>1</em><strong>]</strong> # =&gt; \"e\"\n      </code>",
+              "Access the character at the given position in the string. Be aware\n      that the first position is actually position <em>0</em>."
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "content": "Arrays"
+        },
+        {
+          "type": "paragraph",
+          "content": "An array is an ordered collection of items which is indexed by numbers.\n  So an array contains multiple objects that are mostly related to each\n  other. So what could you do? You could store a collection of the names\n  of your favorite fruits and name it <em>fruits</em>."
+        },
+        {
+          "type": "paragraph",
+          "content": "This is just a small selection of things an Array can do. For more\n  information have a look at the\n  <a href=\"http://ruby-doc.org/core-2.0/Array.html\">ruby-doc for Array</a>."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Usage",
+            "Examples",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Create",
+              "<code><strong>[</strong><em>contents</em><strong>]</strong></code>",
+              "<p><code><strong>[]</strong></code></p>\n\n      <p><code>\n        <strong>[</strong><em>\"Rails\", \"fun\", 5</em><strong>]</strong>\n      </code></p>",
+              "Creates an Array, empty or with the specified contents."
+            ],
+            [
+              "Number of elements",
+              "<code>array<strong>.size</strong></code>",
+              "<p><code>[]<strong>.size</strong> # =&gt; 0</code></p>\n\n      <p><code>[1, 2, 3]<strong>.size</strong> # =&gt; 3</code></p>\n\n      <p><code>[\"foo\", \"bar\"]<strong>.size</strong> # =&gt; 2</code></p>",
+              "Returns the number of elements in an Array."
+            ],
+            [
+              "Access",
+              "<code>\n        array<strong>[</strong><em>position</em><strong>]</strong>\n      </code>",
+              "<pre><code>array = [\"hi\", \"foo\", \"bar\"]\narray<strong>[</strong><em>0</em><strong>]</strong> # =&gt; \"hi\"\narray<strong>[</strong><em>2</em><strong>]</strong> # =&gt; \"bar\"</code></pre>",
+              "As an Array is a collection of different elements, you often want\n      to access a single element of the Array.\n      Arrays are indexed by numbers so you can use a number\n      to access an individual element. Be aware that the\n      numbering actually starts with \"0\" so the first element\n      actually is the 0th. And the last element of a three element\n      array is element number 2."
+            ],
+            [
+              "Adding an element",
+              "<code>array <strong>&lt;&lt;</strong> <em>element</em></code>",
+              "<pre><code>array = [1, 2, 3]\narray <strong>&lt;&lt;</strong> <em>4</em>\narray # =&gt; [1, 2, 3, 4]\n</code></pre>",
+              "Adds the element to the end of the array,\n      increasing the size of the array by one."
+            ],
+            [
+              "Assigning",
+              "<code>array<strong>[</strong><em>number</em><strong>] =\n      </strong> <em>value</em></code>",
+              "<pre><code>array = [\"hi\", \"foo\", \"bar\"]\narray<strong>[</strong><em>2</em><strong>] =</strong> <em>\"new\"</em>\narray # =&gt; [\"hi\", \"foo\", \"new\"]</code></pre>",
+              "Assigning new Array Values works a lot like accessing\n      them; use an equals sign to set a new value. Voila!\n      You changed an element of the array! Weehuuuuu!"
+            ],
+            [
+              "Delete at index",
+              "<code>\n      array<strong>.delete_at</strong><em>(i)</em>\n    </code>",
+              "<pre><code>array = [0, 14, 55, 79]\narray<strong>.delete_at</strong><em>(2)</em>\narray # =&gt; [0, 14, 79]\n</code></pre>",
+              "Deletes the element of the array at the specified index. Remember\n      that indexing starts at 0. If you specify an index larger than the\n      number of elements in the array, nothing will happen."
+            ],
+            [
+              "Iterating",
+              "<code>array<strong>.each</strong> <em>do |e| .. end</em></code>",
+              "<p><code>\n        persons<strong>.each</strong> <em>do |p| puts p.name end</em>\n      </code></p>\n\n      <p><code>\n        numbers<strong>.each</strong> <em>do |n| n = n * 2 end</em>\n      </code></p>",
+              "<p>\n        \"Iterating\" means doing something for <em>each</em> element\n        of the array. Code placed between <em>do</em> and <em>end</em>\n        determines what is done to each element in the array.\n      </p>\n\n      <p>\n        The first example prints the name of every person in the array to\n        the console. The second example simply doubles every number of a\n        given array.\n      </p>"
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "content": "Hashes"
+        },
+        {
+          "type": "paragraph",
+          "content": "Hashes associate a <em>key</em>  to some <em>value</em>. You may then retrieve the value based upon its key.\n  This construct is called a <em>dictionary</em> in other languages, which is appropriate\n  because you use the key to \"look up\" a value, as you would look up a definition for\n  a word in a dictionary. Each key must be unique for a given hash but values can be repeated."
+        },
+        {
+          "type": "paragraph",
+          "content": "Hashes can map from anything to anything! You can map from Strings to\n  Numbers, Strings to Strings, Numbers to Booleans... and you can mix\n  all of those! Although it is common that at least all the keys are of\n  the same class. <em>Symbols</em> are especially common as keys. Symbols\n  look like this: <code>:symbol</code>. A symbol is a colon followed by some\n  characters. You can think of them as special strings that stand for\n  (symbolize) something! We often use symbols because\n  Ruby runs faster when we use symbols instead of strings."
+        },
+        {
+          "type": "paragraph",
+          "content": "Learn more about hashes at\n  <a href=\"http://www.ruby-doc.org/core-2.0/Hash.html\">ruby-doc</a>."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Usage",
+            "Examples",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Creating",
+              "<code>\n      <strong>{</strong>key <strong>=&gt;</strong> value<strong>}</strong>\n    </code>",
+              "<p><code>\n        <strong>{</strong>:hobby <strong>=&gt;</strong>\n        \"programming\"<strong>}</strong>\n      </code></p>\n<pre><code><strong>{</strong>42 <strong>=&gt;</strong> \"answer\", \"score\" <strong>=&gt;</strong> 100,\n :name <strong>=&gt;</strong> \"Tobi\"<strong>}</strong>\n</code></pre>",
+              "You create a hash by surrounding the key-value pairs with curly\n      braces. The arrow always goes from the <em>key</em> to the\n      <em>value</em> depicting the meaning: <em>\"This key points to this\n      value.\"</em>. Key-value pairs are then separated by commas."
+            ],
+            [
+              "Accessing",
+              "<code>hash<strong>[</strong>key<strong>]</strong></code>",
+              "<pre><code>hash = {:key =&gt; \"value\"}\nhash<strong>[</strong>:key<strong>]</strong> # =&gt; \"value\"\nhash<strong>[</strong>foo<strong>]</strong> # =&gt; nil\n</code></pre>",
+              "Accessing an entry in a hash looks a lot like accessing it in\n      an <em>array</em>. However with a hash the key can be anything, not\n      just numbers. If you try to access a key that does not exist, the\n      value <code>nil</code> is returned, which is Ruby's way of saying\n      \"nothing\", because if it doesn't recognize the key it can't return\n      a value for it."
+            ],
+            [
+              "Assigning",
+              "<code>hash<strong>[</strong>key<strong>] =</strong> value</code>",
+              "<pre><code>hash = {:a =&gt; \"b\"}\nhash<strong>[</strong>:key<strong>] =</strong> \"value\"\nhash # =&gt; {:a=&gt;\"b\", :key=&gt;\"value\"}\n</code></pre>",
+              "Assigning values to a hash is similar to assigning values to an\n      array. With a hash, the key can\n      be a number or it can be a symbol, string,\n      number... or anything, really!"
+            ],
+            [
+              "Deleting",
+              "<code>hash<strong>.delete</strong><em>(key)</em></code>",
+              "<pre><code>hash = {:a =&gt; \"b\", :b =&gt; 10}\nhash<strong>.delete</strong><em>(:a)</em>\nhash # =&gt; {:b=&gt;10}\n</code></pre>",
+              "You can delete a specified key from the hash, so that the key and its\n      value can not be accessed."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rails Basics",
+      "elements": [
+        {
+          "type": "paragraph",
+          "content": "This is an introduction to the basics of Rails. We look at the general\n  structure of a Rails application and the important commands used in the terminal."
+        },
+        {
+          "type": "paragraph",
+          "content": "If you do not have Rails installed yet, there is a\n  <a href=\"http://railsapps.github.io/installing-rails.html\">\n    well maintained guide by Daniel Kehoe\n  </a> on how to install Rails on different platforms."
+        },
+        {
+          "type": "subtitle",
+          "content": "The Structure of a Rails app"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Name",
+            "Description"
+          ],
+          "rows": [
+            [
+              "app",
+              "This folder contains your application. Therefore it is the\n      <strong>most important folder</strong> in Ruby on Rails and it is\n      worth digging into its subfolders. See the following rows."
+            ],
+            [
+              "app/assets",
+              "Assets basically are your front-end stuff. This folder contains\n      <em>images</em> you use on your website, <em>javascripts</em> for\n      all your fancy front-end interaction and <em>stylesheets</em> for\n      all your CSS making your website absolutely beautiful."
+            ],
+            [
+              "app/controllers",
+              "The controllers subdirectory contains the controllers, which\n      handle the requests from\n      the users. It is often responsible for a single resource type,\n      such as places, users or attendees. Controllers also tie together\n      the <em>models</em> and the <em>views</em>."
+            ],
+            [
+              "app/helpers",
+              "Helpers are used to take care of logic that is needed in the views\n      in order to keep the views clean of logic and reuse that logic in\n      multiple views."
+            ],
+            [
+              "app/mailers",
+              "Functionality to send emails goes here."
+            ],
+            [
+              "app/models",
+              "The models subdirectory holds the classes that model the business\n      logic of our application. It is concerned with the things our\n      application is about. Often this is data, that is also saved in the\n      database. Examples here are a Person, or a Place class with all\n      their typical behaviour."
+            ],
+            [
+              "app/views",
+              "<p>The views subdirectory contains the display templates that will\n        be displayed to the user after a successful request.\n        By default they are written in HTML with embedded ruby\n        (.html.erb). The embedded ruby is used to insert data from the\n        application. It is then converted to HTML and sent to the browser\n        of the user. It has subdirectories for every resource of our\n        application, e.g. places, persons. These subdirectories contain the\n        associated view files.</p>\n\n      <p>Files starting with an underscore (<em>_</em>) are called\n        <em>partials</em>. Those are parts of a view which are reused in\n        other views. A common example is <em>_form.html.erb</em> which\n        contains the basic form for a given resource. It is used in the\n        <em>new</em> and in the <em>edit</em> view since creating\n        something\n        and editing something looks pretty similar.\n      </p>"
+            ],
+            [
+              "config",
+              "This directory contains the configuration files that your\n      application will need, including your database configuration (in\n      <em>database.yml</em>) and the particularly important\n      <em>routes.rb</em> which decides how web requests are handled.\n      The <em>routes.rb</em> file matches a given URL with the\n      <em>controller</em> which will handle the request."
+            ],
+            [
+              "db",
+              "Contains a lot of <em>database</em> related files.\n      Most importantly the <em>migrations</em> subdirectory, containing\n      all your database migration files. Migrations set up your\n      database structure, including the attributes of your models. With migrations\n      you can add new attributes to existing models or create new models.\n      So you could add the <em>favorite_color</em> attribute to your\n      Person model so everyone can specify their favorite color."
+            ],
+            [
+              "doc",
+              "Contains the documentation you create for your application. Not\n      too important when starting out."
+            ],
+            [
+              "lib",
+              "Short for library. Contains code you've developed that is used in\n      your application and may be used elsewhere. For example, this\n      might be code used to get specific information from Facebook."
+            ],
+            [
+              "log",
+              "See all the funny stuff that is written in the console where you\n      started the Rails server? It is written to your\n      <em>development.log</em>. Logs contain runtime information\n      of your application. If an error happens, it will be recorded\n      here."
+            ],
+            [
+              "public",
+              "Contains static files that do not contain Ruby code, such as error pages."
+            ],
+            [
+              "script",
+              "By default contains what is executed when you type in the\n      <em>rails</em> command. Seldom of importance to beginners."
+            ],
+            [
+              "test",
+              "Contains the tests for your application. With tests you make sure\n      that your application actually does what you think it does. This\n      directory might also be called <em>spec</em>, if you are using the\n      RSpec gem (an alternative testing framework)."
+            ],
+            [
+              "vendor",
+              "A folder for software code provided by others (\"libraries\"). Most\n      often, libraries are provided as <em>ruby gems</em> and\n      installed using the <em>Gemfile</em>. If code is not available as\n      a ruby gem then you should put it here. This might be the case for\n      jQuery plugins. Probably won't be used that often in the beginning."
+            ],
+            [
+              "Gemfile",
+              "<p>A file that specifies a list of gems that are required to run\n      your application. Rails itself is a gem you will find listed in the\n      Gemfile. Ruby gems are self-contained packages of code, more generally\n      called libraries, that add functionality or features to your application.\n      </p>\n\n      <p>If you want to add a new gem to your application,\n        add \"<strong>gem</strong> <em>gem_name</em>\" to your Gemfile,\n        optionally specifying a version number. Save the file and then run\n        <em>bundle install</em> to install the gem.\n      </p>"
+            ],
+            [
+              "Gemfile.lock",
+              "This file specifies the exact versions of all gems you use. Because some\n      gems depend on other gems, Ruby will install all you need\n      automatically. The file also contains specific version numbers.\n      It can be used to make sure that everyone within a team is working\n      with the same versions of gems. The file is auto-generated.\n      <em>Do not edit this file.</em>"
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "content": "Important Rails commands"
+        },
+        {
+          "type": "paragraph",
+          "content": "Here is a summary of important commands that can be used as you develop\n  your Ruby on Rails app. You must be in the root directory of your project\n  to run any of these commands (with the exception of the <em>rails new</em>\n  command). The project or application root directory is the folder containing\n  all the subfolders described above (app, config, etc.)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Usage",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Create a new app",
+              "<code><strong>rails new</strong> <em>name</em></code>",
+              "Create a new Ruby on Rails application with the given name here.\n      This will give you the basic structure to immediately get started.\n      After this command has successfully run your application is in a\n      folder with the same name you gave the application. You have to\n      <em>cd</em> into that folder."
+            ],
+            [
+              "Start the server",
+              "<code><strong>rails server</strong></code>",
+              "<p>You have to start the server in order for your application to\n        respond to your requests. Starting the server might take some time.\n        When it is done, you can access your application under\n        <a href=\"localhost:3000\">localhost:3000</a> in the browser of your\n        choice.</p>\n\n      <p>In order to stop the server, go to the console where it is\n        running and press <strong>Ctrl + C</strong></p>"
+            ],
+            [
+              "Scaffolding",
+              "<code><strong>rails generate scaffold</strong>\n        <em>name attribute:type</em></code>",
+              "<p>\n        The scaffold command magically generates all the common things needed\n        for a new resource for you! This includes <em>controllers, models and views</em>. It\n        also creates the following basic actions: create a new resource,\n        edit a resource, show a resource, and delete a resource.\n      </p>\n\n      <p>That's all the basics you need. Take this example:</p>\n\n      <p><code><strong>rails generate scaffold</strong> <em>product\n        name:string price:integer</em></code></p>\n\n      <p>Now you can create new products, edit them, view them and delete\n        them if you don't need them anymore. Nothing stops you from\n        creating a full fledged web shop now ;-)</p>"
+            ],
+            [
+              "Run migrations",
+              "<code><strong>rake db:migrate</strong></code>",
+              "When you add a new migration, for example by creating\n      a new <em>scaffold</em>, the migration has to be applied to your database.\n      The command is used to update your database."
+            ],
+            [
+              "Install dependencies",
+              "<code><strong>bundle install</strong></code>",
+              "If you just added a new gem to your Gemfile you should run bundle\n      install to install it. Don't forget to restart your server\n      afterwards!"
+            ],
+            [
+              "Check dependencies",
+              "<code><strong>bundle check</strong></code>",
+              "Checks if the dependencies listed in Gemfile are satisfied by currently installed gems"
+            ],
+            [
+              "Show existing routes",
+              "<code><strong>rake routes</strong></code>",
+              "Shows complete list of available routes in your application."
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "content": "ERB: Embedded Ruby"
+        },
+        {
+          "type": "paragraph",
+          "content": "In your views (that is, under <code>app/views</code> in your Rails app) you\n  will find <code>.html.<strong>erb</strong></code> files. <strong>ERB</strong>\n  stands for <strong>E</strong>mbedded <strong>R</strong>u<strong>B</strong>y.\n  This just means that Rails processes some special tags in those files and\n  produces HTML output to send back to the user."
+        },
+        {
+          "type": "paragraph",
+          "content": "There are two ERB tags that you need to remember:\n  <code>&lt;%= <i>ruby_code</i> %&gt;</code> and\n  <code>&lt;% <i>ruby_code</i> %&gt;</code>. Notice that the difference is the\n  <strong>=</strong> in the first tag."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tag",
+            "Examples",
+            "Description"
+          ],
+          "rows": [
+            [
+              "<code>&lt;%<strong>=</strong> %&gt;</code>",
+              "<code><strong>&lt;%= @product.price %&gt;</strong></code>",
+              "It runs the Ruby code and inserts the result to the HTML at that position.\n      You can put <em>any kind of Ruby code</em> between <code>&lt;%=</code> and\n      <code>%&gt;</code>, for instance, <code>&lt;%= 9 * 3 %&gt;</code> will translate to\n      <strong>27</strong> in the page that the user is viewing. However,\n      typically this tag is used to display some data from a model, such as the\n      price of a product, as shown in the example here."
+            ],
+            [
+              "<code>&lt;% %&gt;</code>",
+              "<pre><code><strong>&lt;% if user.admin? %&gt;</strong>\n  &lt;p&gt;Hello Admin!&lt;/p&gt;\n&lt;% end %&gt;</code></pre>",
+              "The Ruby code between the delimiters <code>&lt;%</code> and <code>%&gt;</code>\n      is run but the result will <strong>not</strong> be inserted at this point\n      in the HTML. Therefore these tags are most commonly used for control flow\n      structures such as an if statement in the example, or loops."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Editor tips",
+      "elements": [
+        {
+          "type": "paragraph",
+          "content": "When you write code you will be using a text editor. Of course each text\n  editor is different and configurable. Here are just some functions and\n  their most general short cuts. All of them work in\n  <a href=\"https://sublimetext.com/2\">Sublime Text 2</a>. Your editor may\n  differ!"
+        },
+        {
+          "type": "paragraph",
+          "content": "The shortcuts listed here are for Linux/Windows. On a Mac you will have\n  to replace <em>Ctrl</em> with <em>Cmd</em>."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "Shortcut",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Save file",
+              "<strong>Ctrl + S</strong>",
+              "Saves the currently open file. If it was a new file you may also be\n      asked where to save it."
+            ],
+            [
+              "Undo",
+              "<strong>Ctrl + Z</strong>",
+              "Undo the last change you made to the current file. Can be applied\n      multiple times in succession to undo multiple changes."
+            ],
+            [
+              "Redo",
+              "<p><strong>Ctrl + Y</strong></p>\n\n      <p><em>or Ctrl + Shift + Z</em></p>",
+              "Redo what you just undid with <em>undo</em>, can also be done\n      multiple times."
+            ],
+            [
+              "Find in File",
+              "<strong>Ctrl + F</strong>",
+              "Search for a character sequence within the currently open file.\n      Hit <em>Enter</em> to progress to the next match."
+            ],
+            [
+              "Find in all Files",
+              "<strong>Ctrl + Shift + F</strong>",
+              "Search for a character sequence in all files of the project."
+            ],
+            [
+              "Replace",
+              "<p><strong>Ctrl + H</strong></p>\n\n      <p><em>or Ctrl + R</em></p>",
+              "Replace occurrences of the supplied character sequence with the\n      other supplied character sequence. Useful when renaming something."
+            ],
+            [
+              "Copy",
+              "<strong>Ctrl + C</strong>",
+              "Copy the currently highlighted text into the clipboard."
+            ],
+            [
+              "Cut",
+              "<strong>Ctrl + X</strong>",
+              "Copy the highlighted text into the clipboard but delete it."
+            ],
+            [
+              "Paste",
+              "<strong>Ctrl + V</strong>",
+              "Insert whatever currently is in the clipboard (through\n      <em>Copy</em> or <em>Cut</em>) at the current caret position.\n      Can insert multiple times."
+            ],
+            [
+              "New File",
+              "<strong>Ctrl + N</strong>",
+              "Create a new empty file."
+            ],
+            [
+              "Search and open file",
+              "<strong>Ctrl + P</strong>",
+              "Search for a file giving part of its name (<em>fuzzy search</em>).\n      Pressing <em>enter</em> will open the selected file."
+            ],
+            [
+              "Comment",
+              "<strong>Ctrl + /</strong>",
+              "Marks the selected text as a comment, which means that it will\n      be ignored. Useful when you want to see how something behaves or looks\n      without a specific section of code being run."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Help: What to do when things go wrong?",
+      "elements": [
+        {
+          "type": "paragraph",
+          "content": "Things go wrong all the time. Don't worry, this happens to everyone.\n  So keep calm. When you encounter an error, just google the error message.\n  For best results, add the keywords \"rails\" or \"ruby\". Results from\n  <a href=\"http://stackoverflow.com/questions/tagged/ruby-on-rails?sort=newest\">stackoverflow.com</a>\n  are often really helpful. Look for those! The most experienced developers do this frequently ;-)."
+        },
+        {
+          "type": "paragraph",
+          "content": "Here are common mistakes with a little checklist:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Have you run <em>rake db:migrate</em> to apply the newest database\n    migrations?",
+            "Have you really saved the file you just changed? Unsaved files are\n    often marked in the editor via an asterisk or a point next to their\n    name.",
+            "If you just added a gem to the Gemfile, have you run <em>bundle\n    install</em> to install it?",
+            "If you just installed a gem, have you restarted the server?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "Do you need more beginner friendly in depth information about Ruby on Rails?\n  We have started to gather free tutorials and learning material on a\n  <strong><a href=\"resources.html\">resources</a></strong> page! Please give\n  feedback about your\n  favorite tutorials and lessons!"
+        }
+      ]
+    }
+  ]
+}

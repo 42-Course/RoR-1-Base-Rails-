@@ -1,0 +1,946 @@
+  [1m[35m (0.7ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" varchar NOT NULL PRIMARY KEY) /*application='NewCheatSheet'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" varchar NOT NULL PRIMARY KEY, "value" varchar, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='NewCheatSheet'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:26:50 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.5ms | GC: 0.0ms)
+Completed 200 OK in 25ms (Views: 6.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console" for 127.0.0.1 at 2026-03-21 13:26:53 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.8ms | GC: 0.0ms)
+Completed 200 OK in 6ms (Views: 5.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby" for 127.0.0.1 at 2026-03-21 13:26:53 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/convention" for 127.0.0.1 at 2026-03-21 13:26:54 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"convention"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:26:55 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/convention" for 127.0.0.1 at 2026-03-21 13:26:56 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"convention"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.0ms | GC: 0.0ms)
+Completed 200 OK in 2ms (Views: 1.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console" for 127.0.0.1 at 2026-03-21 13:26:57 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:26:58 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/convention" for 127.0.0.1 at 2026-03-21 13:26:59 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"convention"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console" for 127.0.0.1 at 2026-03-21 13:27:01 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.9ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 2.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby" for 127.0.0.1 at 2026-03-21 13:27:05 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-concepts" for 127.0.0.1 at 2026-03-21 13:27:22 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-concepts"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 12.3ms | GC: 11.3ms)
+Completed 200 OK in 13ms (Views: 12.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 11.3ms)
+
+
+Started GET "/ruby" for 127.0.0.1 at 2026-03-21 13:27:25 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.5ms | GC: 0.6ms)
+Completed 200 OK in 2ms (Views: 1.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.6ms)
+
+
+Started GET "/ruby-concepts" for 127.0.0.1 at 2026-03-21 13:27:27 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-concepts"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 0.8ms | GC: 0.0ms)
+Completed 200 OK in 1ms (Views: 1.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:27:28 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-concepts" for 127.0.0.1 at 2026-03-21 13:27:31 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-concepts"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.5ms | GC: 0.5ms)
+Completed 200 OK in 4ms (Views: 3.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+Started GET "/ruby-numbers" for 127.0.0.1 at 2026-03-21 13:27:32 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-numbers"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.0ms | GC: 0.4ms)
+Completed 200 OK in 3ms (Views: 2.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/ruby-strings" for 127.0.0.1 at 2026-03-21 13:27:33 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-strings"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.0ms | GC: 0.1ms)
+Completed 200 OK in 2ms (Views: 1.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/ruby" for 127.0.0.1 at 2026-03-21 13:27:34 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-arrays" for 127.0.0.1 at 2026-03-21 13:27:35 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-arrays"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.2ms | GC: 0.1ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.0ms | GC: 0.1ms)
+Completed 200 OK in 2ms (Views: 1.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/rails-folder-structure" for 127.0.0.1 at 2026-03-21 13:27:36 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"rails-folder-structure"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.6ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/rails-commands" for 127.0.0.1 at 2026-03-21 13:27:37 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"rails-commands"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.6ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/rails-erb" for 127.0.0.1 at 2026-03-21 13:27:38 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"rails-erb"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/help" for 127.0.0.1 at 2026-03-21 13:27:39 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"help"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/convention" for 127.0.0.1 at 2026-03-21 13:27:41 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"convention"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console" for 127.0.0.1 at 2026-03-21 13:27:43 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.3ms | GC: 0.0ms)
+Completed 200 OK in 2ms (Views: 1.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby" for 127.0.0.1 at 2026-03-21 13:27:45 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-concepts" for 127.0.0.1 at 2026-03-21 13:27:47 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-concepts"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby" for 127.0.0.1 at 2026-03-21 13:27:54 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console" for 127.0.0.1 at 2026-03-21 13:31:08 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.9ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/convention" for 127.0.0.1 at 2026-03-21 13:31:09 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"convention"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.6ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 3.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby" for 127.0.0.1 at 2026-03-21 13:32:23 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.9ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-numbers" for 127.0.0.1 at 2026-03-21 13:32:30 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-numbers"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Started GET "/ruby-numbers" for 127.0.0.1 at 2026-03-21 13:35:19 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-numbers"}
+Completed 500 Internal Server Error in 6ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.9ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/favicon.ico" for 127.0.0.1 at 2026-03-21 13:35:19 +0000
+Processing by ApplicationController#show as */*
+  Parameters: {"page"=>"favicon"}
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/ruby-numbers" for 127.0.0.1 at 2026-03-21 13:35:20 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-numbers"}
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/favicon.ico" for 127.0.0.1 at 2026-03-21 13:35:20 +0000
+Processing by ApplicationController#show as */*
+  Parameters: {"page"=>"favicon"}
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Started GET "/ruby-numbers" for 127.0.0.1 at 2026-03-21 13:35:30 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-numbers"}
+Completed 500 Internal Server Error in 5ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.8ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/favicon.ico" for 127.0.0.1 at 2026-03-21 13:35:30 +0000
+Processing by ApplicationController#show as */*
+  Parameters: {"page"=>"favicon"}
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/ruby-numbers" for 127.0.0.1 at 2026-03-21 13:35:45 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-numbers"}
+Completed 500 Internal Server Error in 4ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/favicon.ico" for 127.0.0.1 at 2026-03-21 13:35:45 +0000
+Processing by ApplicationController#show as */*
+  Parameters: {"page"=>"favicon"}
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/ruby-numbers" for 127.0.0.1 at 2026-03-21 13:36:39 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-numbers"}
+Completed 500 Internal Server Error in 5ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.9ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/favicon.ico" for 127.0.0.1 at 2026-03-21 13:36:39 +0000
+Processing by ApplicationController#show as */*
+  Parameters: {"page"=>"favicon"}
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:22:in `block in section_for'
+app/models/cheat_sheet/registry.rb:22:in `each'
+app/models/cheat_sheet/registry.rb:22:in `find'
+app/models/cheat_sheet/registry.rb:22:in `section_for'
+app/controllers/application_controller.rb:7:in `show'
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:36:50 +0000
+Processing by ApplicationController#show as HTML
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:75:in `block in build_nav_items'
+app/models/cheat_sheet/registry.rb:72:in `map'
+app/models/cheat_sheet/registry.rb:72:in `build_nav_items'
+app/models/cheat_sheet/registry.rb:27:in `nav_items'
+app/models/cheat_sheet/registry.rb:17:in `section_slugs'
+app/controllers/application_controller.rb:6:in `show'
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:36:58 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+Completed 500 Internal Server Error in 5ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.8ms)
+
+
+  
+NoMethodError (undefined method `title' for an instance of CheatSheet::Section):
+  
+app/models/cheat_sheet/registry.rb:75:in `block in build_nav_items'
+app/models/cheat_sheet/registry.rb:72:in `map'
+app/models/cheat_sheet/registry.rb:72:in `build_nav_items'
+app/models/cheat_sheet/registry.rb:27:in `nav_items'
+app/models/cheat_sheet/registry.rb:17:in `section_slugs'
+app/controllers/application_controller.rb:6:in `show'
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:37:28 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.7ms | GC: 0.4ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.2ms | GC: 0.6ms)
+Completed 200 OK in 13ms (Views: 6.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.2ms)
+
+
+Started GET "/console-basics" for 127.0.0.1 at 2026-03-21 13:37:30 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.0ms | GC: 0.8ms)
+Completed 200 OK in 4ms (Views: 3.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.8ms)
+
+
+Started GET "/editor-tips" for 127.0.0.1 at 2026-03-21 13:37:36 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"editor-tips"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.5ms | GC: 1.5ms)
+Completed 200 OK in 4ms (Views: 3.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.1ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 127.0.0.1 at 2026-03-21 13:37:37 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.9ms | GC: 3.8ms)
+Completed 200 OK in 9ms (Views: 6.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 6.0ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 127.0.0.1 at 2026-03-21 13:37:42 +0000
+Processing by ApplicationController#show as */*
+  Parameters: {"page"=>"help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 1.4ms | GC: 1.3ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.3ms | GC: 4.6ms)
+Completed 200 OK in 11ms (Views: 8.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 8.2ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 127.0.0.1 at 2026-03-21 13:37:51 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 0.9ms | GC: 0.0ms)
+Completed 200 OK in 1ms (Views: 1.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 127.0.0.1 at 2026-03-21 13:39:02 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 0.9ms | GC: 0.0ms)
+Completed 200 OK in 2ms (Views: 1.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 127.0.0.1 at 2026-03-21 13:40:26 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-basics" for 127.0.0.1 at 2026-03-21 13:40:37 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.0ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/cheat-sheet-conventions" for 127.0.0.1 at 2026-03-21 13:40:46 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.6ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 3.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console-basics" for 127.0.0.1 at 2026-03-21 13:40:47 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 0.9ms | GC: 0.0ms)
+Completed 200 OK in 2ms (Views: 1.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-basics" for 127.0.0.1 at 2026-03-21 13:40:48 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.0ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/rails-basics" for 127.0.0.1 at 2026-03-21 13:40:51 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"rails-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.1ms | GC: 0.0ms)
+Completed 200 OK in 2ms (Views: 1.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/editor-tips" for 127.0.0.1 at 2026-03-21 13:40:53 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"editor-tips"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.4ms | GC: 0.0ms)
+Completed 200 OK in 2ms (Views: 1.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 127.0.0.1 at 2026-03-21 13:40:54 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.2ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/cheat-sheet-conventions" for 127.0.0.1 at 2026-03-21 13:40:55 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:40:56 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.1ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:41:52 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.1ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:42:17 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.8ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 3.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:42:29 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.2ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:42:37 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-03-21 13:42:42 +0000
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.4ms | GC: 0.3ms)
+Completed 200 OK in 2ms (Views: 1.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/console-basics" for 127.0.0.1 at 2026-03-21 13:42:44 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.0ms | GC: 0.3ms)
+Completed 200 OK in 3ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/console-basics" for 127.0.0.1 at 2026-03-21 13:42:54 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.5ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 3.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/console-basics" for 127.0.0.1 at 2026-03-21 13:43:05 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.7ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 3.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console-basics" for 127.0.0.1 at 2026-03-21 13:43:10 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.7ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 3.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console-basics" for 127.0.0.1 at 2026-03-21 13:43:14 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.8ms | GC: 0.0ms)
+Completed 200 OK in 5ms (Views: 3.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/cheat-sheet-conventions" for 127.0.0.1 at 2026-03-21 13:43:22 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.0ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/console-basics" for 127.0.0.1 at 2026-03-21 13:43:22 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-basics" for 127.0.0.1 at 2026-03-21 13:43:25 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.2ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/rails-basics" for 127.0.0.1 at 2026-03-21 13:43:28 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"rails-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.9ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/editor-tips" for 127.0.0.1 at 2026-03-21 13:43:36 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"editor-tips"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 127.0.0.1 at 2026-03-21 13:43:37 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/ruby-basics" for 127.0.0.1 at 2026-03-21 13:43:46 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"ruby-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.9ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/rails-basics" for 127.0.0.1 at 2026-03-21 13:43:49 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"rails-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.0ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/cheat-sheet-conventions" for 127.0.0.1 at 2026-03-21 13:43:51 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 127.0.0.1 at 2026-03-21 13:48:29 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/editor-tips" for 127.0.0.1 at 2026-03-21 13:48:30 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"editor-tips"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/editor-tips" for 127.0.0.1 at 2026-03-21 13:48:37 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"editor-tips"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.4ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 2.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/cheat-sheet-conventions" for 10.0.2.2 at 2026-03-21 14:13:53 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 31.8ms | GC: 10.2ms)
+Completed 200 OK in 168ms (Views: 47.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 24.5ms)
+
+
+[ActionDispatch::HostAuthorization::DefaultResponseApp] Blocked hosts: 
+[ActionDispatch::HostAuthorization::DefaultResponseApp] Blocked hosts: 
+[ActionDispatch::HostAuthorization::DefaultResponseApp] Blocked hosts: 
+Started GET "/cheat-sheet-conventions" for 10.0.2.2 at 2026-03-21 14:38:38 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.9ms | GC: 0.0ms)
+Completed 200 OK in 8ms (Views: 3.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/cheat-sheet-conventions" for 127.0.0.1 at 2026-03-21 14:40:02 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.7ms | GC: 0.3ms)
+Completed 200 OK in 38ms (Views: 6.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 11.3ms)
+
+
+Started GET "/cheat-sheet-conventions" for 127.0.0.1 at 2026-03-21 14:40:51 +0000
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='NewCheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.9ms | GC: 0.3ms)
+Completed 200 OK in 23ms (Views: 6.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 11.6ms)
+
+
+Started GET "/editor-tips" for 127.0.0.1 at 2026-03-21 14:40:54 +0000
+Processing by ApplicationController#show as HTML
+  Parameters: {"page"=>"editor-tips"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.8ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+

@@ -1,0 +1,159 @@
+.font-architects, .cs-navbar {
+  font-family: 'Architects Daughter', cursive;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #333;
+  background: #fff;
+}
+
+code {
+  font-family: 'Menlo', 'Monaco', 'Consolas', 'Courier New', monospace;
+  font-size: 92%;
+  color: #c7254e;
+  background-color: #f9f2f4;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+a {
+  color: #d3360b;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #a02508;
+  text-decoration: underline;
+}
+
+.cs-main {
+  min-height: calc(100vh - 60px);
+}
+
+.cs-section {
+  margin-bottom: 2.5rem;
+  scroll-margin-top: 70px;
+}
+
+.cs-anchor {
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 400;
+  margin-right: 0.4rem;
+  font-size: 1rem;
+}
+
+.cs-anchor:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+.cs-title,
+.cs-section-title {
+  font-family: 'Architects Daughter', cursive;
+  color: #555;
+  margin: 0.75rem 0 0.25rem;
+}
+
+.cs-subtitle {
+  color: #777;
+  margin: 0.5rem 0 0.5rem;
+}
+
+.cs-paragraph {
+  color: #444;
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.cs-table {
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.cs-table thead th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cs-table tbody tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+.cs-table tbody tr:hover {
+  background-color: #fdf3f0;
+}
+
+.cs-table td, .cs-table th {
+  vertical-align: middle;
+}
+
+.cs-navbar {
+  background-color: #d9230f;
+  padding: 0.5rem 1rem;
+}
+
+.cs-navbar-brand {
+  color: #fff !important;
+  font-size: 1.3rem;
+}
+
+.cs-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 1rem;
+  padding: 0.5rem 0.7rem;
+}
+
+.cs-navbar .nav-link:hover,
+.cs-navbar .nav-link.active {
+  color: #fff !important;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+
+.cs-navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.cs-navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.cs-dropdown-menu {
+  background-color: #b91d0c;
+  border: none;
+}
+
+.cs-dropdown-menu .dropdown-item {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.85rem;
+}
+
+.cs-dropdown-menu .dropdown-item:hover,
+.cs-dropdown-menu .dropdown-item:focus {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+.cs-dropdown-divider {
+  border-color: rgba(255, 255, 255, 0.2);
+  margin: 0.25rem 0;
+}
+
+.cs-navbar .dropdown-toggle.btn-link {
+  text-decoration: none;
+  border: none;
+  box-shadow: none;
+}
+
+.cs-footer {
+  background-color: #2d2d2d;
+  color: #aaa;
+  text-align: center;
+  padding: 1rem;
+}
+
+.cs-footer a {
+  color: #d3360b;
+}

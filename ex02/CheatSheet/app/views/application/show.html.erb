@@ -1,0 +1,13 @@
+<% content_for :title, @title %>
+
+<div class="container">
+  <main class="cs-main">
+    <% if @section %>
+      <section class="cs-section">
+        <% @section.contents.each do |content| %>
+          <%= raw content.render %>
+        <% end %>
+      </section>
+    <% end %>
+  </main>
+</div>

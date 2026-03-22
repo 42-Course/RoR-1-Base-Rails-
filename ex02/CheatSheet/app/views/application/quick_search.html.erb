@@ -1,0 +1,27 @@
+<% content_for :title, "Quick search" %>
+
+<div class="container">
+  <main class="cs-main">
+    <h1 class="cs-title">Quick search</h1>
+    <table id="quick-search-table" class="table table-bordered table-hover table-sm cs-table">
+      <thead class="table-dark">
+        <tr>
+          <th>Concept</th>
+          <th>Usage</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% @tables.each do |table| %>
+          <% table.rows.each do |row| %>
+            <tr>
+              <% 3.times do |i| %>
+                <td><%= raw(row[i] || "") %></td>
+              <% end %>
+            </tr>
+          <% end %>
+        <% end %>
+      </tbody>
+    </table>
+  </main>
+</div>
