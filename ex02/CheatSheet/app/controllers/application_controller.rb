@@ -1,3 +1,5 @@
+# Serves cheat sheet pages and the quick-search table overview.
+# :reek:InstanceVariableAssumption
 class ApplicationController < ActionController::Base
   allow_browser versions: :modern
   stale_when_importmap_changes

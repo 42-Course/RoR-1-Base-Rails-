@@ -1,3 +1,5 @@
+# Serves cheat sheet pages, selecting the section from the request slug.
+# :reek:InstanceVariableAssumption
 class ApplicationController < ActionController::Base
   allow_browser versions: :modern
   stale_when_importmap_changes

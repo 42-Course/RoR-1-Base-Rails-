@@ -445,3 +445,123 @@ Processing by ApplicationController#show as HTML
 Completed 200 OK in 3ms (Views: 2.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
 
 
+Started GET "/quick-search" for 172.18.0.1 at 2026-06-22 15:05:37 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='CheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page" => "quick-search"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 11.4ms | GC: 0.0ms)
+Completed 200 OK in 40ms (Views: 15.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/log-book" for 172.18.0.1 at 2026-06-22 15:05:38 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#log_book as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/log_book.html.erb within layouts/application
+  Rendered application/log_book.html.erb within layouts/application (Duration: 2.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.2ms | GC: 0.0ms)
+Completed 200 OK in 8ms (Views: 6.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/service-worker" for 172.18.0.1 at 2026-06-22 15:05:39 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as */*
+  Parameters: {"page" => "service-worker"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.1ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 2.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/help-what-to-do-when-things-go-wrong" for 172.18.0.1 at 2026-06-22 15:05:40 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as HTML
+  Parameters: {"page" => "help-what-to-do-when-things-go-wrong"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.5ms | GC: 0.0ms)
+Completed 200 OK in 5ms (Views: 4.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/cheat-sheet-conventions" for 172.18.0.1 at 2026-06-22 15:05:41 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as HTML
+  Parameters: {"page" => "cheat-sheet-conventions"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.0ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/service-worker" for 172.18.0.1 at 2026-06-22 15:05:41 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as */*
+  Parameters: {"page" => "service-worker"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.7ms | GC: 0.0ms)
+Completed 200 OK in 6ms (Views: 4.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/service-worker" for 172.18.0.1 at 2026-06-22 15:05:42 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as */*
+  Parameters: {"page" => "service-worker"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.0ms | GC: 0.0ms)
+Completed 200 OK in 5ms (Views: 3.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/console-basics" for 172.18.0.1 at 2026-06-22 15:05:42 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as HTML
+  Parameters: {"page" => "console-basics"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.1ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/service-worker" for 172.18.0.1 at 2026-06-22 15:05:43 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as */*
+  Parameters: {"page" => "service-worker"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.6ms | GC: 0.0ms)
+Completed 200 OK in 4ms (Views: 3.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2026-06-22 15:05:44 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.0ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/service-worker" for 172.18.0.1 at 2026-06-22 15:05:45 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as */*
+  Parameters: {"page" => "service-worker"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.3ms | GC: 0.0ms)
+Completed 200 OK in 2ms (Views: 1.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+

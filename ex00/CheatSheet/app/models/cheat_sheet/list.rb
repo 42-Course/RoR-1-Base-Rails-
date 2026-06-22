@@ -1,4 +1,5 @@
 module CheatSheet
+  # Renders an unordered list of cheat sheet items.
   class List < Content
     def initialize(items)
       @items = items

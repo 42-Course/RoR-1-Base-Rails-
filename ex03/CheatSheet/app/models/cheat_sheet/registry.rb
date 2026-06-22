@@ -1,10 +1,10 @@
 require "json"
 
 module CheatSheet
+  # Loads the scraped cheat sheet JSON into a memoized Sheet and derives the
+  # navigation metadata used to build routes and the page sidebar.
   class Registry
     SEED_PATH = Rails.root.join("db", "seeds", "cheat_sheet.json")
-
-    # Sections excluded from scraping
     EXCLUDED = %w[Resources About].freeze
 
     class << self
@@ -12,22 +12,19 @@ module CheatSheet
         @sheet ||= load_sheet
       end
 
-      # Returns ordered array of section slugs (for routes/nav)
       def section_slugs
         nav_items.map { |item| item[:slug] }
       end
 
-      # Returns the Section object for a given slug
       def section_for(slug)
-        sheet.sections.find { |s| slugify(s.title) == slug }
+        sheet.sections.find { |section| slugify(section.title) == slug }
       end
 
-      # Returns nav structure: [{slug:, title:, subsections: [{anchor:, title:}]}]
       def nav_items
         @nav_items ||= build_nav_items
       end
 
-      def reset!
+      def reset
         @sheet = nil
         @nav_items = nil
       end
@@ -36,47 +33,21 @@ module CheatSheet
 
       def load_sheet
         data = JSON.parse(File.read(SEED_PATH), symbolize_names: true)
-        build_sheet(data)
-      end
-
-      def build_sheet(data)
-        built = Sheet.new("NewCheatSheet")
-
-        data[:sections].each do |section_data|
-          next if EXCLUDED.include?(section_data[:title])
-
-          section = Section.new(section_data[:title])
-
-          section_data[:elements].each do |el|
-            case el[:type]
-            when "subtitle"
-              section.add(Subtitle.new(el[:content]))
-            when "paragraph"
-              section.add(Paragraph.new(el[:content]))
-            when "table"
-              table = Table.new(el[:columns])
-              el[:rows].each { |row| table.add_row(*row) }
-              section.add(table)
-            when "list"
-              section.add(List.new(el[:items]))
-            end
-          end
-
-          built.add_section(section)
-        end
-
-        built
+        SheetBuilder.build(data, title: "NewCheatSheet", excluded: EXCLUDED)
       end
 
       def build_nav_items
-        sheet.sections.map do |section|
-          subtitles = section.contents.select { |c| c.is_a?(Subtitle) }
-          {
-            slug: slugify(section.title),
-            title: section.title,
-            subsections: subtitles.map { |s| { anchor: s.anchor, title: s.body } }
-          }
-        end
+        sheet.sections.map { |section| nav_item(section) }
+      end
+
+      def nav_item(section)
+        title = section.title
+        { slug: slugify(title), title: title, subsections: subsections(section) }
+      end
+
+      def subsections(section)
+        section.contents.select { |content| content.is_a?(Subtitle) }
+               .map { |subtitle| { anchor: subtitle.anchor, title: subtitle.body } }
       end
 
       def slugify(text)

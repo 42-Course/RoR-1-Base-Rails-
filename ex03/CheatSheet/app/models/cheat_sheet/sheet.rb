@@ -1,4 +1,5 @@
 module CheatSheet
+  # The full cheat sheet: an ordered collection of sections.
   class Sheet
     attr_reader :title, :sections
 

@@ -1,6 +1,7 @@
 require "cgi"
 
 module CheatSheet
+  # Abstract base for a renderable piece of cheat sheet content.
   class Content
     attr_reader :body
 

@@ -495,3 +495,58 @@ Processing by ApplicationController#show as HTML
 Completed 200 OK in 3ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
 
 
+Started GET "/editor-tips" for 172.18.0.1 at 2026-06-22 15:04:32 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='CheatSheet'*/[0m
+Processing by ApplicationController#show as HTML
+  Parameters: {"page" => "editor-tips"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 1.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.6ms | GC: 0.0ms)
+Completed 200 OK in 36ms (Views: 11.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/service-worker" for 172.18.0.1 at 2026-06-22 15:04:33 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as */*
+  Parameters: {"page" => "service-worker"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 14.3ms | GC: 0.0ms)
+Completed 200 OK in 16ms (Views: 15.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/editor-tips" for 172.18.0.1 at 2026-06-22 15:04:37 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as HTML
+  Parameters: {"page" => "editor-tips"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.1ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/quick-search" for 172.18.0.1 at 2026-06-22 15:04:39 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#quick_search as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering application/quick_search.html.erb within layouts/application
+  Rendered application/quick_search.html.erb within layouts/application (Duration: 1.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.6ms | GC: 0.0ms)
+Completed 200 OK in 6ms (Views: 4.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/service-worker" for 172.18.0.1 at 2026-06-22 15:04:40 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 10.0.2.0/10.0.2.255, 127.0.0.0/127.255.255.255, ::1, ::ffff:127.0.0.0/::ffff:127.255.255.255
+Processing by ApplicationController#show as */*
+  Parameters: {"page" => "service-worker"}
+  Rendering layout layouts/application.html.erb
+  Rendering application/show.html.erb within layouts/application
+  Rendered application/show.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1.7ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+

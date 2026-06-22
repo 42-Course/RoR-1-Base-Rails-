@@ -1,4 +1,5 @@
 module CheatSheet
+  # Renders a bordered HTML table, padding every row to the column count.
   class Table < Content
     attr_reader :columns, :rows
 
@@ -8,19 +9,14 @@ module CheatSheet
     end
 
     def add_row(*cells)
-      adjusted = cells[0, @columns.size] || []
-      adjusted << "" while adjusted.size < @columns.size
-      @rows << adjusted
+      width = @columns.size
+      row = cells.first(width)
+      row << "" while row.size < width
+      @rows << row
       self
     end
 
     def render
-      header_cells = @columns.map { |c| "<th>#{CGI.escapeHTML(c)}</th>" }.join
-      body_rows = @rows.map do |row|
-        cells = row.map { |cell| "<td>#{cell}</td>" }.join
-        "<tr>#{cells}</tr>"
-      end.join("\n")
-
       <<~HTML
         <table class="table table-bordered table-hover table-sm cs-table">
           <thead class="table-dark">
@@ -31,6 +27,16 @@ module CheatSheet
           </tbody>
         </table>
       HTML
+    end
+
+    private
+
+    def header_cells
+      @columns.map { |column| "<th>#{CGI.escapeHTML(column)}</th>" }.join
+    end
+
+    def body_rows
+      @rows.map { |row| "<tr><td>#{row.join('</td><td>')}</td></tr>" }.join("\n")
     end
   end
 end

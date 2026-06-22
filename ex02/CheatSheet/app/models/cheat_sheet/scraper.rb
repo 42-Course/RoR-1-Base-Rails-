@@ -3,99 +3,90 @@ require "nokogiri"
 require "json"
 
 module CheatSheet
+  # Downloads the public Rails beginner cheat sheet and converts its HTML
+  # into a normalized hash of sections and content elements.
   class Scraper
     URL = "https://www.pragtob.info/rails-beginner-cheatsheet/"
     OUTPUT_PATH = "db/seeds/cheat_sheet.json"
 
+    SELECTOR = "h1, h2, h3, h4, p, table, ul".freeze
+    SKIP_ANCESTORS = %w[footer nav header].freeze
+    NESTED_ANCESTORS = { "p" => %w[li td th table], "ul" => %w[li ul ol] }.freeze
+
     class << self
       def scrape(source_url = URL)
-        doc = Nokogiri::HTML(URI.open(source_url))
-        parse(doc, source_url)
+        document = Nokogiri::HTML(URI.open(source_url))
+        { url: source_url, sections: build_sections(document) }
       end
 
       def scrape_and_save(source_url = URL)
         data = scrape(source_url)
-        path = Rails.root.join(OUTPUT_PATH)
-        FileUtils.mkdir_p(File.dirname(path))
-        File.write(path, JSON.pretty_generate(data))
-        puts "Saved cheat sheet data to #{path}"
+        write_seed(data)
         data
       end
 
       private
 
-      def parse(doc, source_url)
-        sections = []
-        current_section = nil
-
-        doc.css("h1, h2, h3, h4, p, table, ul").each do |el|
-          next if nested_skip?(el)
-
-          case el.name
-          when "h1"
-            current_section = { title: el.text.strip, elements: [] }
-            sections << current_section
-          when "h2", "h3", "h4"
-            next unless current_section
-            current_section[:elements] << { type: "subtitle", content: el.text.strip }
-          when "p"
-            next unless current_section
-            html = el.inner_html.strip
-            next if html.empty?
-            current_section[:elements] << { type: "paragraph", content: html }
-          when "table"
-            next unless current_section
-            current_section[:elements] << parse_table(el)
-          when "ul"
-            next unless current_section
-            current_section[:elements] << parse_list(el)
-          end
-        end
-
-        { url: source_url, sections: sections }
+      def write_seed(data)
+        path = Rails.root.join(OUTPUT_PATH)
+        FileUtils.mkdir_p(File.dirname(path))
+        File.write(path, JSON.pretty_generate(data))
+        puts "Saved cheat sheet data to #{path}"
       end
 
-      def nested_skip?(el)
-        # Skip anything inside a footer, nav, or header
-        return true if el.ancestors.any? { |a| %w[footer nav header].include?(a.name) }
+      def build_sections(document)
+        nodes = document.css(SELECTOR).reject { |element| nested_skip?(element) }
+        nodes.each_with_object([]) { |element, sections| append(sections, element) }
+      end
 
-        case el.name
-        when "p"
-          el.ancestors.any? { |a| %w[li td th table].include?(a.name) }
-        when "ul"
-          el.ancestors.any? { |a| %w[li ul ol].include?(a.name) }
+      def append(sections, element)
+        if element.name == "h1"
+          sections << new_section(element)
         else
-          false
+          add_element(sections.last, element)
         end
       end
 
-      def parse_table(table)
-        headers = table.css("thead th, thead td").map { |cell| cell.text.strip }
-
-        if headers.empty?
-          first_row = table.at("tr")
-          headers = first_row&.css("th, td")&.map { |c| c.text.strip } || []
-        end
-
-        rows = []
-        table.css("tbody tr").each do |tr|
-          cells = tr.css("td").map { |cell| cell.inner_html.strip }
-          rows << cells unless cells.empty?
-        end
-
-        if rows.empty?
-          table.css("tr").drop(1).each do |tr|
-            cells = tr.css("td, th").map { |cell| cell.inner_html.strip }
-            rows << cells unless cells.empty?
-          end
-        end
-
-        { type: "table", columns: headers, rows: rows }
+      def new_section(element)
+        { title: element.text.strip, elements: [] }
       end
 
-      def parse_list(ul)
-        items = ul.css("> li").map { |li| li.inner_html.strip }
-        { type: "list", items: items }
+      def add_element(section, element)
+        return unless section
+
+        item = element_item(element)
+        section[:elements] << item if item
+      end
+
+      def element_item(element)
+        case element.name
+        when "p"     then paragraph_item(element)
+        when "table" then TableParser.parse(element)
+        when "ul"    then list_item(element)
+        else              { type: "subtitle", content: element.text.strip }
+        end
+      end
+
+      def paragraph_item(element)
+        html = element.inner_html.strip
+        return if html.empty?
+
+        { type: "paragraph", content: html }
+      end
+
+      def list_item(element)
+        { type: "list", items: element.css("> li").map { |li| li.inner_html.strip } }
+      end
+
+      def nested_skip?(element)
+        return true if ancestor?(element, SKIP_ANCESTORS)
+
+        forbidden = NESTED_ANCESTORS[element.name]
+        forbidden ? ancestor?(element, forbidden) : false
+      end
+
+      def ancestor?(element, names)
+        element.ancestors.any? { |ancestor| names.include?(ancestor.name) }
       end
     end
   end

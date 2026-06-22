@@ -1,9 +1,10 @@
 require "json"
 
 module CheatSheet
+  # Loads the scraped cheat sheet JSON into a memoized Sheet and derives the
+  # navigation metadata and flat table list used across the application.
   class Registry
     SEED_PATH = Rails.root.join("db", "seeds", "cheat_sheet.json")
-
     EXCLUDED = %w[Resources About].freeze
 
     class << self
@@ -16,7 +17,7 @@ module CheatSheet
       end
 
       def section_for(slug)
-        sheet.sections.find { |s| slugify(s.title) == slug }
+        sheet.sections.find { |section| slugify(section.title) == slug }
       end
 
       def nav_items
@@ -24,10 +25,10 @@ module CheatSheet
       end
 
       def all_tables
-        @all_tables ||= collect_all_tables
+        @all_tables ||= sheet.sections.flat_map { |section| tables_in(section) }
       end
 
-      def reset!
+      def reset
         @sheet = nil
         @nav_items = nil
         @all_tables = nil
@@ -37,57 +38,25 @@ module CheatSheet
 
       def load_sheet
         data = JSON.parse(File.read(SEED_PATH), symbolize_names: true)
-        build_sheet(data)
+        SheetBuilder.build(data, title: "CheatSheet", excluded: EXCLUDED)
       end
 
-      def build_sheet(data)
-        built = Sheet.new("CheatSheet")
-
-        data[:sections].each do |section_data|
-          next if EXCLUDED.include?(section_data[:title])
-
-          section = Section.new(section_data[:title])
-
-          section_data[:elements].each do |el|
-            case el[:type]
-            when "subtitle"
-              section.add(Subtitle.new(el[:content]))
-            when "paragraph"
-              section.add(Paragraph.new(el[:content]))
-            when "table"
-              table = Table.new(el[:columns])
-              el[:rows].each { |row| table.add_row(*row) }
-              section.add(table)
-            when "list"
-              section.add(List.new(el[:items]))
-            end
-          end
-
-          built.add_section(section)
-        end
-
-        built
+      def tables_in(section)
+        section.contents.select { |content| content.is_a?(Table) }
       end
 
       def build_nav_items
-        sheet.sections.map do |section|
-          subtitles = section.contents.select { |c| c.is_a?(Subtitle) }
-          {
-            slug: slugify(section.title),
-            title: section.title,
-            subsections: subtitles.map { |s| { anchor: s.anchor, title: s.body } }
-          }
-        end
+        sheet.sections.map { |section| nav_item(section) }
       end
 
-      def collect_all_tables
-        tables = []
-        sheet.sections.each do |section|
-          section.contents.each do |content|
-            tables << content if content.is_a?(Table)
-          end
-        end
-        tables
+      def nav_item(section)
+        title = section.title
+        { slug: slugify(title), title: title, subsections: subsections(section) }
+      end
+
+      def subsections(section)
+        section.contents.select { |content| content.is_a?(Subtitle) }
+               .map { |subtitle| { anchor: subtitle.anchor, title: subtitle.body } }
       end
 
       def slugify(text)

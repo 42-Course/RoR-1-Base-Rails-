@@ -1,4 +1,5 @@
 module CheatSheet
+  # A titled group of cheat sheet content objects.
   class Section
     attr_reader :contents, :title
 
