@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="900" viewBox="0 0 1100 900">
+  <rect width="1100" height="900" fill="#ffffff" />
+  <text x="24" y="39.6" font-family="sans-serif" font-size="18" fill="#333">
+    /tmp/P/RoR/RoR - 1 - Base Rails
+  </text>
+  <g transform="translate(24,72)">
+    <circle cx="329.32" cy="402.06" r="145.82" fill="#fff" />
+    <circle cx="329.32" cy="402.06" r="145.82"
+            fill="none" stroke="#222" stroke-width="1.2"
+            stroke-dasharray="434.12 48 434.12"
+            transform="rotate(90 329.32 402.06)" />
+    <circle cx="623.03" cy="402.06" r="146" fill="#fff" />
+    <circle cx="623.03" cy="402.06" r="146"
+            fill="none" stroke="#222" stroke-width="1.2"
+            stroke-dasharray="434.67 48 434.67"
+            transform="rotate(90 623.03 402.06)" />
+    <circle cx="476" cy="656.30" r="145.82" fill="#fff" />
+    <circle cx="476" cy="656.30" r="145.82"
+            fill="none" stroke="#222" stroke-width="1.2"
+            stroke-dasharray="434.09 48 434.09"
+            transform="rotate(90 476 656.30)" />
+    <circle cx="476" cy="147.75" r="145.87" fill="#fff" />
+    <circle cx="476" cy="147.75" r="145.87"
+            fill="none" stroke="#222" stroke-width="1.2"
+            stroke-dasharray="434.25 48 434.25"
+            transform="rotate(90 476 147.75)" />
+    <circle cx="635.36" cy="578.95" r="29.44" fill="#1b9e77" />
+    <circle cx="634" cy="225.96" r="28.55" fill="#d95f02" />
+    <circle cx="310.55" cy="582.32" r="33.54" fill="#7570b3" />
+    <circle cx="299.37" cy="215.36" r="41.38" fill="#e7298a" />
+    <circle cx="329.32" cy="402.06" r="143.94" fill="#fff" />
+    <circle cx="329.32" cy="402.06" r="143.94"
+            fill="none" stroke="#222" stroke-width="1.2"
+            stroke-dasharray="407.20 90 407.20"
+            transform="rotate(90 329.32 402.06)" />
+    <circle cx="623.03" cy="402.06" r="144.12" fill="#fff" />
+    <circle cx="623.03" cy="402.06" r="144.12"
+            fill="none" stroke="#222" stroke-width="1.2"
+            stroke-dasharray="397.26 111 397.26"
+            transform="rotate(90 623.03 402.06)" />
+    <circle cx="476" cy="656.30" r="143.93" fill="#fff" />
+    <circle cx="476" cy="656.30" r="143.93"
+            fill="none" stroke="#222" stroke-width="1.2"
+            stroke-dasharray="407.18 90 407.18"
+            transform="rotate(90 476 656.30)" />
+    <circle cx="476" cy="147.75" r="143.98" fill="#fff" />
+    <circle cx="476" cy="147.75" r="143.98"
+            fill="none" stroke="#222" stroke-width="1.2"
+            stroke-dasharray="407.34 90 407.34"
+            transform="rotate(90 476 147.75)" />
+    <circle cx="339.56" cy="415.03" r="0" fill="#fff" />
+    <circle cx="341.44" cy="415.03" r="0" fill="#fff" />
+    <circle cx="340.50" cy="416.66" r="0" fill="#fff" />
+    <circle cx="340.50" cy="413.40" r="0" fill="#fff" />
+    <circle cx="338.61" cy="413.40" r="0" fill="#fff" />
+    <circle cx="342.38" cy="413.40" r="0" fill="#fff" />
+    <circle cx="342.38" cy="416.66" r="0" fill="#fff" />
+    <circle cx="338.61" cy="416.66" r="0" fill="#fff" />
+    <circle cx="299.21" cy="415.03" r="37.56" fill="#66a61e" />
+    <circle cx="376.80" cy="415.03" r="32.57" fill="#e6ab02" />
+    <circle cx="340.69" cy="430.58" r="4.86" fill="#a6761d" />
+    <circle cx="342.34" cy="359.82" r="30.62" fill="#666666" />
+    <circle cx="343.05" cy="483.26" r="41.67" fill="#d95f02" />
+    <circle cx="414.79" cy="350.35" r="40.56" fill="#1b9e77" />
+    <circle cx="265.58" cy="333.68" r="48.58" fill="#d95f02" />
+    <circle cx="417.22" cy="467.99" r="32.17" fill="#7570b3" />
+    <circle cx="262.13" cy="482.31" r="37.38" fill="#7570b3" />
+    <circle cx="634.48" cy="413.67" r="0" fill="#fff" />
+    <circle cx="636.36" cy="413.67" r="0" fill="#fff" />
+    <circle cx="635.42" cy="415.31" r="0" fill="#fff" />
+    <circle cx="635.42" cy="412.04" r="0" fill="#fff" />
+    <circle cx="633.54" cy="412.04" r="0" fill="#fff" />
+    <circle cx="637.31" cy="412.04" r="0" fill="#fff" />
+    <circle cx="637.31" cy="415.31" r="0" fill="#fff" />
+    <circle cx="633.54" cy="415.31" r="0" fill="#fff" />
+    <circle cx="594.13" cy="413.67" r="37.56" fill="#66a61e" />
+    <circle cx="671.72" cy="413.67" r="32.57" fill="#e6ab02" />
+    <circle cx="635.61" cy="429.22" r="4.86" fill="#a6761d" />
+    <circle cx="637.27" cy="358.46" r="30.62" fill="#666666" />
+    <circle cx="637.98" cy="481.91" r="41.67" fill="#d95f02" />
+    <circle cx="709.72" cy="349" r="40.56" fill="#1b9e77" />
+    <circle cx="560.51" cy="332.33" r="48.58" fill="#d95f02" />
+    <circle cx="712.15" cy="466.64" r="32.17" fill="#7570b3" />
+    <circle cx="556.09" cy="481.52" r="38.34" fill="#7570b3" />
+    <circle cx="486.17" cy="669.34" r="0" fill="#fff" />
+    <circle cx="488.06" cy="669.34" r="0" fill="#fff" />
+    <circle cx="487.12" cy="670.97" r="0" fill="#fff" />
+    <circle cx="487.12" cy="667.71" r="0" fill="#fff" />
+    <circle cx="485.23" cy="667.71" r="0" fill="#fff" />
+    <circle cx="489" cy="667.71" r="0" fill="#fff" />
+    <circle cx="489" cy="670.97" r="0" fill="#fff" />
+    <circle cx="485.23" cy="670.97" r="0" fill="#fff" />
+    <circle cx="445.83" cy="669.34" r="37.56" fill="#66a61e" />
+    <circle cx="523.42" cy="669.34" r="32.57" fill="#e6ab02" />
+    <circle cx="487.31" cy="684.89" r="4.86" fill="#a6761d" />
+    <circle cx="488.96" cy="614.13" r="30.62" fill="#666666" />
+    <circle cx="489.67" cy="737.57" r="41.67" fill="#d95f02" />
+    <circle cx="561.41" cy="604.66" r="40.56" fill="#1b9e77" />
+    <circle cx="412.20" cy="587.99" r="48.58" fill="#d95f02" />
+    <circle cx="563.84" cy="722.31" r="32.17" fill="#7570b3" />
+    <circle cx="408.79" cy="736.60" r="37.34" fill="#7570b3" />
+    <circle cx="486.55" cy="160.37" r="0" fill="#fff" />
+    <circle cx="488.44" cy="160.37" r="0" fill="#fff" />
+    <circle cx="487.49" cy="162" r="0" fill="#fff" />
+    <circle cx="487.49" cy="158.74" r="0" fill="#fff" />
+    <circle cx="485.61" cy="158.74" r="0" fill="#fff" />
+    <circle cx="489.38" cy="158.74" r="0" fill="#fff" />
+    <circle cx="489.38" cy="162" r="0" fill="#fff" />
+    <circle cx="485.61" cy="162" r="0" fill="#fff" />
+    <circle cx="446.20" cy="160.37" r="37.56" fill="#66a61e" />
+    <circle cx="523.79" cy="160.37" r="32.57" fill="#e6ab02" />
+    <circle cx="487.69" cy="175.91" r="4.86" fill="#a6761d" />
+    <circle cx="489.34" cy="105.16" r="30.62" fill="#666666" />
+    <circle cx="490.05" cy="228.60" r="41.67" fill="#d95f02" />
+    <circle cx="561.79" cy="95.69" r="40.56" fill="#1b9e77" />
+    <circle cx="412.58" cy="79.02" r="48.58" fill="#d95f02" />
+    <circle cx="564.22" cy="213.33" r="32.17" fill="#7570b3" />
+    <circle cx="408.87" cy="227.80" r="37.63" fill="#7570b3" />
+    <text x="635.36" y="578.95" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="8.412028573770336" fill="#fff">docker-compose.yaml</text>
+    <text x="634" y="225.96" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="8.157498585176674" fill="#fff">Dockerfile</text>
+    <text x="310.55" y="582.32" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.581627330893749" fill="#fff">README.md</text>
+    <text x="299.37" y="215.36" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.822749780199432" fill="#fff">Vagrantfile</text>
+    <text x="299.21" y="415.03" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="10.73068348624904" fill="#fff">.dockerignore</text>
+    <text x="376.80" y="415.03" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.306357820455897" fill="#fff">.rubocop.yml</text>
+    <text x="342.34" y="359.82" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="8.749611080410308" fill="#fff">config.ru</text>
+    <text x="343.05" y="483.26" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.904800830983007" fill="#fff">Dockerfile</text>
+    <text x="414.79" y="350.35" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.58789077446278" fill="#fff">Gemfile</text>
+    <text x="265.58" y="333.68" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#fff">Gemfile.lock</text>
+    <text x="417.22" y="467.99" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.192703054990805" fill="#fff">Rakefile</text>
+    <text x="262.13" y="482.31" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="10.680954027004745" fill="#fff">README.md</text>
+    <text x="594.13" y="413.67" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="10.73068348624904" fill="#fff">.dockerignore</text>
+    <text x="671.72" y="413.67" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.306357820455897" fill="#fff">.rubocop.yml</text>
+    <text x="637.27" y="358.46" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="8.749611080410308" fill="#fff">config.ru</text>
+    <text x="637.98" y="481.91" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.904800830983007" fill="#fff">Dockerfile</text>
+    <text x="709.72" y="349" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.58789077446278" fill="#fff">Gemfile</text>
+    <text x="560.51" y="332.33" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#fff">Gemfile.lock</text>
+    <text x="712.15" y="466.64" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.192703054990805" fill="#fff">Rakefile</text>
+    <text x="556.09" y="481.52" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="10.95348787387063" fill="#fff">README.md</text>
+    <text x="445.83" y="669.34" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="10.73068348624904" fill="#fff">.dockerignore</text>
+    <text x="523.42" y="669.34" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.306357820455897" fill="#fff">.rubocop.yml</text>
+    <text x="488.96" y="614.13" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="8.749611080410308" fill="#fff">config.ru</text>
+    <text x="489.67" y="737.57" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.904800830983007" fill="#fff">Dockerfile</text>
+    <text x="561.41" y="604.66" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.58789077446278" fill="#fff">Gemfile</text>
+    <text x="412.20" y="587.99" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#fff">Gemfile.lock</text>
+    <text x="563.84" y="722.31" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.192703054990805" fill="#fff">Rakefile</text>
+    <text x="408.79" y="736.60" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="10.668111397624028" fill="#fff">README.md</text>
+    <text x="446.20" y="160.37" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="10.73068348624904" fill="#fff">.dockerignore</text>
+    <text x="523.79" y="160.37" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.306357820455897" fill="#fff">.rubocop.yml</text>
+    <text x="489.34" y="105.16" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="8.749611080410308" fill="#fff">config.ru</text>
+    <text x="490.05" y="228.60" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.904800830983007" fill="#fff">Dockerfile</text>
+    <text x="561.79" y="95.69" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11.58789077446278" fill="#fff">Gemfile</text>
+    <text x="412.58" y="79.02" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#fff">Gemfile.lock</text>
+    <text x="564.22" y="213.33" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="9.192703054990805" fill="#fff">Rakefile</text>
+    <text x="408.87" y="227.80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="10.752251755885093" fill="#fff">README.md</text>
+    <defs><path id="rim-ex01-RoR---1---Base-Rails-623-402" d="M 599.14 262.02 A 146 146 0 0 1 646.92 262.02"/></defs>
+    <text font-family="sans-serif" font-size="14" fill="#000">
+      <textPath href="#rim-ex01-RoR---1---Base-Rails-623-402" startOffset="50%" text-anchor="middle">ex01</textPath>
+    </text>
+    <defs><path id="rim-ex03-RoR---1---Base-Rails-476-148" d="M 452.11 7.85 A 145.87 145.87 0 0 1 499.89 7.85"/></defs>
+    <text font-family="sans-serif" font-size="14" fill="#000">
+      <textPath href="#rim-ex03-RoR---1---Base-Rails-476-148" startOffset="50%" text-anchor="middle">ex03</textPath>
+    </text>
+    <defs><path id="rim-ex00-RoR---1---Base-Rails-329-402" d="M 305.43 262.20 A 145.82 145.82 0 0 1 353.22 262.20"/></defs>
+    <text font-family="sans-serif" font-size="14" fill="#000">
+      <textPath href="#rim-ex00-RoR---1---Base-Rails-329-402" startOffset="50%" text-anchor="middle">ex00</textPath>
+    </text>
+    <defs><path id="rim-ex02-RoR---1---Base-Rails-476-656" d="M 452.11 516.46 A 145.82 145.82 0 0 1 499.89 516.46"/></defs>
+    <text font-family="sans-serif" font-size="14" fill="#000">
+      <textPath href="#rim-ex02-RoR---1---Base-Rails-476-656" startOffset="50%" text-anchor="middle">ex02</textPath>
+    </text>
+    <defs><path id="rim-NewCheatSheet-ex01-RoR---1---Base-Rails-623-402" d="M 568.89 272.49 A 144.12 144.12 0 0 1 677.17 272.49"/></defs>
+    <text font-family="sans-serif" font-size="14" fill="#000">
+      <textPath href="#rim-NewCheatSheet-ex01-RoR---1---Base-Rails-623-402" startOffset="50%" text-anchor="middle">NewCheatSheet</textPath>
+    </text>
+    <defs><path id="rim-CheatSheet-ex03-RoR---1---Base-Rails-476-148" d="M 431.73 14.74 A 143.98 143.98 0 0 1 520.27 14.74"/></defs>
+    <text font-family="sans-serif" font-size="14" fill="#000">
+      <textPath href="#rim-CheatSheet-ex03-RoR---1---Base-Rails-476-148" startOffset="50%" text-anchor="middle">CheatSheet</textPath>
+    </text>
+    <defs><path id="rim-CheatSheet-ex00-RoR---1---Base-Rails-329-402" d="M 285.05 269.09 A 143.94 143.94 0 0 1 373.59 269.09"/></defs>
+    <text font-family="sans-serif" font-size="14" fill="#000">
+      <textPath href="#rim-CheatSheet-ex00-RoR---1---Base-Rails-329-402" startOffset="50%" text-anchor="middle">CheatSheet</textPath>
+    </text>
+    <defs><path id="rim-CheatSheet-ex02-RoR---1---Base-Rails-476-656" d="M 431.73 523.35 A 143.93 143.93 0 0 1 520.27 523.35"/></defs>
+    <text font-family="sans-serif" font-size="14" fill="#000">
+      <textPath href="#rim-CheatSheet-ex02-RoR---1---Base-Rails-476-656" startOffset="50%" text-anchor="middle">CheatSheet</textPath>
+    </text>
+  </g>
+
+  <g class="legend">
+    <g transform="translate(900, 804)">
+      <circle cx="6" cy="0" r="6" fill="#d95f02" />
+      <text x="20" y="0" font-family="sans-serif" font-size="12"
+            dominant-baseline="middle" fill="#000">.lock</text>
+    </g>
+    <g transform="translate(900, 822)">
+      <circle cx="6" cy="0" r="6" fill="#7570b3" />
+      <text x="20" y="0" font-family="sans-serif" font-size="12"
+            dominant-baseline="middle" fill="#000">.md</text>
+    </g>
+    <g transform="translate(900, 840)">
+      <circle cx="6" cy="0" r="6" fill="#666666" />
+      <text x="20" y="0" font-family="sans-serif" font-size="12"
+            dominant-baseline="middle" fill="#000">.ru</text>
+    </g>
+    <g transform="translate(900, 858)">
+      <circle cx="6" cy="0" r="6" fill="#1b9e77" />
+      <text x="20" y="0" font-family="sans-serif" font-size="12"
+            dominant-baseline="middle" fill="#000">.yaml</text>
+    </g>
+    <g transform="translate(900, 876)">
+      <circle cx="6" cy="0" r="6" fill="#e6ab02" />
+      <text x="20" y="0" font-family="sans-serif" font-size="12"
+            dominant-baseline="middle" fill="#000">.yml</text>
+    </g>
+  </g>
+</svg>
